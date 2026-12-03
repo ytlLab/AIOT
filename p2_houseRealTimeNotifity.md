@@ -5,7 +5,7 @@
 ## 硬體接腳說明
 | 元件 | 元件腳位 | ESP32 腳位 | 備註 |
 |---|---|---|---|
-| 蜂鳴器 Buzzer | 訊號 (S / +) | **GPIO 32** | GND 接 GND |
+| 蜂鳴器 Buzzer | 訊號 I / O | **GPIO 32** | VCC 接 3.3V，GND 接 GND |
 | OLED SSD1306 (I2C) | SDA | **GPIO 21** | ESP32 預設 I2C |
 | | SCL | **GPIO 22** | ESP32 預設 I2C |
 | | VCC / GND | 3.3V / GND | I2C 位址 `0x3C` |
