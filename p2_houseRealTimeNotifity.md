@@ -2,6 +2,8 @@
 > 目標：用 ESP32 結合震動感測器、PIR 人體感測器、OLED、蜂鳴器，
 > 打造「門窗異常」使用 Discord 即時通知，並可遠端控制」的居家防盜系統。
 
+[程式範例](https://drive.google.com/file/d/1Ah1GwOcoMt1JXaP5K3hylx6xDtDsFeUk/view?usp=sharing)
+
 ## 硬體接腳說明
 | 元件 | 元件腳位 | ESP32 腳位 | 備註 |
 |---|---|---|---|
