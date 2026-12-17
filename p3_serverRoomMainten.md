@@ -2,6 +2,8 @@
 > 目標：用 ESP32 結合 ACS712 電流感測器、MQ-135 氣體感測器、三色 LED，
 > 打造「電流異常、氣體異常」本地即時亮燈，並用網頁監看、交給 Gemini 判斷原因」的機房監控系統。
 
+[程式範例](https://drive.google.com/file/d/1FosPqe1IU2lAkgOl8kZSC8ksl_jSNlaj/view?usp=drive_link)
+
 ## 硬體接腳說明
 | 元件 | 元件腳位 | ESP32 腳位 | 備註 |
 |---|---|---|---|
